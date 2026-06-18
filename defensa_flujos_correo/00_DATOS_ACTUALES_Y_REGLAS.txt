@@ -1,0 +1,66 @@
+CLINICA VETERINARIA FUMICAN - DATOS ACTUALES PARA DEFENSA
+
+Objetivo:
+Usar estos datos para no equivocarse con IDs durante la defensa.
+
+Correos ya creados segun captura de pgAdmin:
+
+1) Usuario ID: 1
+   Nombre: Juan Carlos Perez Seras
+   Correo: juanperez@uagrm.edu.bo
+   Rol ID: 3
+   Cliente ID: 1
+   CI: 4715292
+
+2) Usuario ID: 2
+   Nombre: Gonzalo Quispe Huanca
+   Correo: ruddygonzqh@gmail.com
+   Rol ID: 3
+   Cliente ID: 2
+   CI: 12345678
+
+3) Usuario ID: 3
+   Nombre: Aldair Copa Condo
+   Correo: copaaldair23@gmail.com
+   Rol ID: 1
+   Rol: administrador
+
+4) Usuario ID: 4
+   Nombre: Janco Lopez
+   Correo: aldocopa2000@gmail.com
+   Rol ID: 2
+   Rol: veterinario
+   Cliente ID: 3
+   CI: 90000002
+
+5) Usuario ID: 5
+   Nombre: Ricardo Tapia Alarcon
+   Correo: ricardotapiaalarcon@gmail.com
+   Rol ID: 3
+   Rol: cliente
+   Cliente ID: 4
+   CI: 90000009
+
+Reglas importantes para explicar:
+
+- El administrador puede crear usuarios y asignar roles.
+- El veterinario gestiona datos operativos de la veterinaria.
+- El cliente solo ve informacion propia: sus mascotas, sus notas de venta y sus pagos.
+- El comando HELP cambia segun el rol del correo remitente.
+- Los comandos se envian en el ASUNTO del correo.
+- Para GENERAR_QR y CONSULTAR_QR se usa el CUERPO con formato campo: valor.
+- PagoFacil acepta en esta prueba montos bajos entre 0.01 y 0.50 Bs.
+
+Correos de la captura para usar si quieres crear mas cuentas:
+
+- nazarethcopacondo@gmail.com
+- aldocopa2000@gmail.com             YA CREADO como veterinario
+- j34995230@gmail.com
+- leonicolperez@gmail.com
+- suarezbombon73@gmail.com
+- motorsbolivian@gmail.com
+- sistemassrl2026@gmail.com
+- copa.aldair@ficct.uagrm.edu.bo
+- andreahurtad987@gmail.com
+- ricardotapiaalarcon@gmail.com      YA CREADO como cliente
+

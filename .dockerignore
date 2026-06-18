@@ -1,0 +1,9 @@
+target/
+tools/
+.settings/
+.classpath
+.project
+.git/
+.codex/
+.agents/
+*.log

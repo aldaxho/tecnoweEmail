@@ -1,0 +1,87 @@
+ORDEN RECOMENDADO PARA LA DEFENSA
+
+1) Iniciar el bot en Eclipse.
+
+Debe verse:
+Conexion a PostgreSQL exitosa.
+Servidor de correo iniciado.
+Intervalo de lectura: 30 segundos.
+
+2) Admin envia HELP.
+
+Correo:
+copaaldair23@gmail.com
+
+ASUNTO:
+HELP
+
+3) Admin crea un usuario nuevo de la captura.
+
+Ejemplo:
+CREATECLIENTES[Andrea, Hurtado, 90000017, femenino, 2000-01-17, andreahurtad987@gmail.com, cliente]
+
+4) Admin lista clientes.
+
+ASUNTO:
+LISTARCLIENTES[*]
+
+5) Veterinario envia HELP.
+
+Correo:
+aldocopa2000@gmail.com
+
+ASUNTO:
+HELP
+
+6) Veterinario crea mascota para Ricardo.
+
+ASUNTO:
+CREATEMASCOTAS[Firulais,8.5,Negro,2022-04-15,https://google.com/firulais.jpg,4,1]
+
+7) Cliente Ricardo envia HELP.
+
+Correo:
+ricardotapiaalarcon@gmail.com
+
+ASUNTO:
+HELP
+
+8) Cliente Ricardo lista sus mascotas.
+
+ASUNTO:
+LISTARMASCOTAS[*]
+
+9) Veterinario crea nota de venta para Ricardo.
+
+ASUNTO:
+CREATENOTASVENTAS[4,4,,0.25]
+
+10) Cliente Ricardo lista sus notas.
+
+ASUNTO:
+LISTARNOTASVENTAS[*]
+
+11) Cliente Ricardo genera QR.
+
+ASUNTO:
+GENERAR_QR
+
+CUERPO:
+ci: 90000009
+nota_venta_id: 1
+nombre: Ricardo Tapia Alarcon
+telefono: 70000009
+monto: 0.25
+concepto: Pago prueba nota venta Ricardo
+
+12) Probar permiso denegado.
+
+Correo:
+ricardotapiaalarcon@gmail.com
+
+ASUNTO:
+CREATECATEGORIAS[Categoria Prohibida]
+
+Resultado esperado:
+Error: no tiene permiso para ejecutar este comando.
+

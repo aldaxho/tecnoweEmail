@@ -1,0 +1,147 @@
+FLUJO 2 - VETERINARIO
+
+Correo remitente recomendado:
+aldocopa2000@gmail.com
+
+Actor segun documentacion:
+Veterinario.
+
+Que demuestra este flujo:
+- CU2 Gestion de Mascotas.
+- CU3 Gestion de Productos.
+- Gestion operativa de inventario.
+- Creacion de nota de venta para cobro.
+- Acceso permitido al personal veterinario.
+
+------------------------------------------------------------
+PASO 1 - Ver comandos disponibles como veterinario
+------------------------------------------------------------
+
+ASUNTO:
+HELP
+
+Resultado esperado:
+El veterinario ve comandos operativos, no comandos administrativos totales.
+
+------------------------------------------------------------
+PASO 2 - Crear especie
+------------------------------------------------------------
+
+ASUNTO:
+CREATEESPECIES[Perro]
+
+Si ya existe, usar:
+CREATEESPECIES[Gato]
+
+------------------------------------------------------------
+PASO 3 - Crear raza
+------------------------------------------------------------
+
+ASUNTO:
+CREATERAZAS[Bulldog,1]
+
+Si Bulldog ya existe o el ID no corresponde, usar otra raza:
+CREATERAZAS[Labrador,1]
+
+------------------------------------------------------------
+PASO 4 - Crear mascota para Ricardo
+------------------------------------------------------------
+
+Datos actuales:
+- Ricardo Tapia Alarcon
+- Cliente ID: 4
+- CI: 90000009
+
+ASUNTO:
+CREATEMASCOTAS[Firulais,8.5,Negro,2022-04-15,https://google.com/firulais.jpg,4,1]
+
+Resultado esperado:
+Se crea una mascota asociada al cliente Ricardo.
+
+------------------------------------------------------------
+PASO 5 - Listar mascotas como veterinario
+------------------------------------------------------------
+
+ASUNTO:
+LISTARMASCOTAS[*]
+
+Resultado esperado:
+El veterinario puede ver todas las mascotas de la clinica.
+
+------------------------------------------------------------
+PASO 6 - Crear categoria de medicamentos
+------------------------------------------------------------
+
+ASUNTO:
+CREATECATEGORIAS[Antibioticos]
+
+Si ya existe, usar:
+CREATECATEGORIAS[Antiparasitarios]
+
+------------------------------------------------------------
+PASO 7 - Crear medicamento
+------------------------------------------------------------
+
+ASUNTO:
+CREATEMEDICAMENTOS[Amoxicilina 500mg,500mg,Labs Bolivia,2028-12-01,0,1]
+
+Resultado esperado:
+Se crea un producto/medicamento.
+
+------------------------------------------------------------
+PASO 8 - Crear almacen
+------------------------------------------------------------
+
+ASUNTO:
+CREATEALMACENES[Almacen Central,Clinica Principal,Medicamentos y productos]
+
+------------------------------------------------------------
+PASO 9 - Crear proveedor
+------------------------------------------------------------
+
+ASUNTO:
+CREATEPROVEEDORES[Proveedor Demo,Bolivia,70000000,proveedor@demo.com,Av Siempre Viva]
+
+------------------------------------------------------------
+PASO 10 - Crear inventario
+------------------------------------------------------------
+
+ASUNTO:
+CREATEINVENTARIOS[1,1,20,15.50]
+
+Resultado esperado:
+Registra stock y precio para el producto en almacen.
+
+------------------------------------------------------------
+PASO 11 - Listar inventarios
+------------------------------------------------------------
+
+ASUNTO:
+LISTARINVENTARIOS[*]
+
+------------------------------------------------------------
+PASO 12 - Crear nota de venta para Ricardo
+------------------------------------------------------------
+
+Datos actuales:
+- Cliente Ricardo ID: 4
+- Veterinario Janco usuario ID: 4
+- Consulta ID vacio porque no se esta usando consulta medica en esta prueba.
+- Monto bajo para QR: 0.25 Bs
+
+ASUNTO:
+CREATENOTASVENTAS[4,4,,0.25]
+
+Resultado esperado:
+Se crea una nota de venta pendiente para Ricardo.
+
+------------------------------------------------------------
+PASO 13 - Listar notas de venta como veterinario
+------------------------------------------------------------
+
+ASUNTO:
+LISTARNOTASVENTAS[*]
+
+Resultado esperado:
+El veterinario ve las notas de venta de la clinica.
+

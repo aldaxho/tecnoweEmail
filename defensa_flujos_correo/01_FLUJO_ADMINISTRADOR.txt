@@ -1,0 +1,103 @@
+FLUJO 1 - ADMINISTRADOR
+
+Correo remitente:
+copaaldair23@gmail.com
+
+Actor segun documentacion:
+Propietario/Administrador.
+
+Que demuestra este flujo:
+- CU1 Gestion de Usuarios.
+- Validacion de roles y permisos.
+- Creacion de cuentas por correo.
+- Correo de bienvenida al usuario creado.
+- Listados administrativos.
+
+------------------------------------------------------------
+PASO 1 - Ver comandos disponibles como administrador
+------------------------------------------------------------
+
+ASUNTO:
+HELP
+
+Resultado esperado:
+El sistema responde una guia completa porque el administrador tiene todos los permisos.
+
+------------------------------------------------------------
+PASO 2 - Crear usuarios faltantes usando correos de la captura
+------------------------------------------------------------
+
+NOTA:
+Ignora los que ya estan creados:
+- copaaldair23@gmail.com
+- aldocopa2000@gmail.com
+- ricardotapiaalarcon@gmail.com
+
+ASUNTO:
+CREATECLIENTES[Nazareth, Copa Condo, 90000010, femenino, 2000-01-10, nazarethcopacondo@gmail.com, cliente]
+
+ASUNTO:
+CREATECLIENTES[Jorge, Torres, 90000011, masculino, 2000-01-11, j34995230@gmail.com, cliente]
+
+ASUNTO:
+CREATECLIENTES[Leandro, Perez, 90000012, masculino, 2000-01-12, leonicolperez@gmail.com, veterinario]
+
+ASUNTO:
+CREATECLIENTES[Bombon, Suarez, 90000013, masculino, 2000-01-13, suarezbombon73@gmail.com, cliente]
+
+ASUNTO:
+CREATECLIENTES[Bolivian, Motors, 90000014, otro, 2000-01-14, motorsbolivian@gmail.com, cliente]
+
+ASUNTO:
+CREATECLIENTES[Aldo, SRL, 90000015, otro, 2000-01-15, sistemassrl2026@gmail.com, administrador]
+
+ASUNTO:
+CREATECLIENTES[Aldair, Copa Condo, 90000016, masculino, 2000-01-16, copa.aldair@ficct.uagrm.edu.bo, veterinario]
+
+ASUNTO:
+CREATECLIENTES[Andrea, Hurtado, 90000017, femenino, 2000-01-17, andreahurtad987@gmail.com, cliente]
+
+Resultado esperado:
+- El administrador recibe confirmacion de creacion.
+- Cada correo creado recibe bienvenida.
+- El sistema genera password temporal.
+
+------------------------------------------------------------
+PASO 3 - Listar clientes
+------------------------------------------------------------
+
+ASUNTO:
+LISTARCLIENTES[*]
+
+Resultado esperado:
+El administrador ve todos los clientes registrados en tabla HTML.
+
+------------------------------------------------------------
+PASO 4 - Probar compatibilidad tecnica de la materia
+------------------------------------------------------------
+
+ASUNTO:
+LISPER["*"]
+
+Resultado esperado:
+Lista clientes/personas usando la estructura nueva usuarios + clientes.
+
+------------------------------------------------------------
+PASO 5 - Ver reportes disponibles
+------------------------------------------------------------
+
+ASUNTO:
+LISTARVENTASPORCLIENTE[*]
+
+ASUNTO:
+LISTARVENTASPORMES[*]
+
+ASUNTO:
+LISTARCOMPRASPORMES[*]
+
+ASUNTO:
+LISTARCOMPRASPORPROVEEDOR[*]
+
+Resultado esperado:
+El administrador puede ver reportes y estadisticas.
+

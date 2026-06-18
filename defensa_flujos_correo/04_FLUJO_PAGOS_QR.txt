@@ -1,0 +1,72 @@
+FLUJO 4 - PAGOS QR
+
+Actor recomendado:
+Cliente Ricardo.
+
+Correo remitente:
+ricardotapiaalarcon@gmail.com
+
+Que demuestra este flujo:
+- CU7 Gestion de Pagos.
+- Generacion de QR por correo.
+- Monto limitado a centavos en Bs.
+- Consulta de estado de transaccion.
+
+------------------------------------------------------------
+ANTES DE EMPEZAR
+------------------------------------------------------------
+
+Debe existir una nota de venta para Ricardo.
+
+Ejemplo creado por veterinario:
+CREATENOTASVENTAS[4,4,,0.25]
+
+Si no sabes el ID de la nota, Ricardo puede enviar:
+LISTARNOTASVENTAS[*]
+
+------------------------------------------------------------
+PASO 1 - Generar QR
+------------------------------------------------------------
+
+ASUNTO:
+GENERAR_QR
+
+CUERPO:
+ci: 90000009
+nota_venta_id: 1
+nombre: Ricardo Tapia Alarcon
+telefono: 70000009
+monto: 0.25
+concepto: Pago prueba nota venta Ricardo
+
+Resultado esperado:
+El sistema responde con:
+- ID de transaccion PagoFacil
+- Estado inicial
+- QR como imagen adjunta
+
+IMPORTANTE:
+Si la nota de venta real no es ID 1, cambia nota_venta_id por el ID que salga en LISTARNOTASVENTAS[*].
+
+------------------------------------------------------------
+PASO 2 - Consultar estado del QR
+------------------------------------------------------------
+
+ASUNTO:
+CONSULTAR_QR
+
+CUERPO:
+transaccion: AQUI_PONER_ID_TRANSACCION
+
+Resultado esperado:
+El sistema consulta PagoFacil y responde el estado actual.
+
+------------------------------------------------------------
+EXPLICACION PARA DEFENSA
+------------------------------------------------------------
+
+En local no existe callback publico HTTPS.
+Por eso el sistema permite consultar el estado usando CONSULTAR_QR.
+
+Cuando se despliegue en servidor con HTTPS, PagoFacil puede notificar al callback.
+

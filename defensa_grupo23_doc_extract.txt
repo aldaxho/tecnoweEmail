@@ -1,0 +1,527 @@
+UNIVERSIDAD AUTONOMA GABRIEL RENE MORENO
+FACULTAD DE INGENIERIA EN CIENCIAS DE LA COMPUTACION Y TELECOMUNICACIONES
+CLINICA VETERINARIA FUMICAN
+Materia: Tecnología Web 
+Sigla: INF513 - SA
+Docente: Ing. Evans Balcázar Veizaga
+Universitarios:
+Barea Villca Soledad	            	                        210039795
+Copa Condo Aldair			                        218146329
+Lopez Rueda Moises			                        216164249
+Grupo: 23
+Semestre I/2026
+Santa Cruz De La Sierra – Bolivia
+CONTENIDO
+CAPITULO 1:	
+PERFIL DEL PROYECTO
+ INTRODUCCION
+Vivimos en una época donde la tecnología ya no es un lujo, sino una necesidad. Desde que aparecieron las primeras computadoras y, más tarde, una red global llamada Internet, nuestra forma de trabajar, comunicarnos y hacer negocios cambió para siempre. Esta revolución digital ha tocado todas las áreas de nuestra vida, y los negocios no han sido la excepción. Hoy en día, una empresa que no utiliza herramientas digitales corre el riesgo de quedarse atrás.
+En este contexto, tener acceso a una computadora o un teléfono inteligente se ha vuelto algo tan común como tener electricidad o agua potable. Las empresas, incluso las más pequeñas, se han visto obligadas a adaptarse a los nuevos tiempos. Las clínicas veterinarias, por ejemplo, ya no pueden funcionar solo con libretas, recetas escritas a mano y archivadores físicos. Los dueños de mascotas esperan respuestas rápidas, citas bien organizadas y un seguimiento claro de la salud de sus animales.
+Por esta razón, nace la idea de ayudar a la Clínica Veterinaria Fumican a dar ese paso hacia el mundo digital. Este proyecto propone desarrollar una herramienta de software pensada especialmente para esta clínica: una aplicación web que permita gestionar de forma sencilla y ordenada a los clientes y a sus mascotas. La aplicación pondrá especial atención en el control de enfermedades, tratamientos, vacunas y otros aspectos importantes de la salud veterinaria.
+Por lo tanto, hacer que los dueños de las mascotas como los empleados de la clínica puedan acceder a la información de forma rápida y desde cualquier lugar, es indispensable. No se trata solo de tener un sistema bonito, sino de que realmente mejore la experiencia de todos los días, ahorrando tiempo, evitando pérdidas de papeles y, sobre todo, ayudando a que las mascotas reciban una mejor atención.
+ ANTECEDENTES
+En los últimos años, cada vez más clínicas veterinarias han decidido dejar atrás los archivos en papel y adoptar sistemas digitales para manejar las historias clínicas de sus pacientes. ¿La razón? Sencillamente porque les permite mantener un control mucho más ordenado y confiable de la información de cada mascota. Ya no se pierden papeles, no hay letras ilegibles y cualquier veterinario puede ver el historial completo de un animal en segundos.
+Esta tendencia no es un lujo, sino una necesidad real para poder brindar una atención de calidad. Cuando un veterinario tiene acceso rápido a los tratamientos previos, alergias o vacunas de una mascota, puede tomar mejores decisiones y ofrecer un servicio más eficiente.
+Para entender mejor lo que ya existe en el mercado, revisamos tres softwares veterinarios que han tenido buena acogida en clínicas de Latinoamérica y otros países:
+VetWare: Es un sistema de gestión veterinaria con trayectoria internacional que no solo facilita el registro de historias clínicas de mascotas, si no que también ayuda a administrar de citas, controlar de inventario de medicamentos y una interfaz amigable para la administración de turnos y hospitalizaciones. VetWare ha sido implementado en diversas clínicas en América Latina y se destaca por su capacidad de generar reportes detallados para cada paciente.
+PetDesk Esta plataforma puso el foco en algo que a veces se descuida: la comunicación entre la clínica y los dueños de las mascotas. ¿Cuántas veces se olvida una cita o una vacuna? PetDesk envía recordatorios automáticos, permite gestionar los registros médicos y llevar un control de los tratamientos que deben repetirse. Es como tener un asistente personal que recuerda todo por ti. Los dueños se sienten más acompañados y las clínicas reducen las ausencias en las consultas.
+eVetPractice: Este es un software más completo, de esos que intentan abarcar todo lo que pasa dentro de una clínica: desde las citas y la facturación hasta el inventario, los registros médicos y el seguimiento de tratamientos. Una de sus características más interesantes es que permite guardar imágenes, como radiografías o ecografías, y tenerlas siempre a mano para comparar resultados. Muchas clínicas en Estados Unidos y Latinoamérica lo utilizan porque les facilita la vida.
+ DESCRIPCION DEL PROBLEMA
+La Clínica Veterinaria Fumican enfrenta desafíos en la gestión de sus registros y atención de pacientes debido al volumen creciente de mascotas y la falta de un sistema digital centralizado. La ausencia de un control eficiente de la información de los pacientes y sus historiales médicos resulta en procesos lentos, afectando la calidad del servicio y la capacidad de respuesta del personal.
+ SITUACION DESEADA
+La Clínica Veterinaria Fumican gestiona de manera eficiente, segura y centralizada la información de sus pacientes a través de un sistema digital que permite un acceso rápido, confiable y preciso a los historiales médicos. Esta situación deseada se traduce en una mejora sustancial de la calidad del servicio, una optimización en la atención de las mascotas y una facilitación de la labor del personal. Todo ello garantiza una experiencia más ágil, ordenada y satisfactoria tanto para los propietarios como para el equipo veterinario.
+ OBJETIVOS
+OBJETIVO GENERAL
+Desarrollar un software de gestión para la Clínica Veterinaria Fumican que centralice la administración de usuarios, mascotas, consultas y servicios, optimizando los procesos clínicos y administrativos del establecimiento.
+OBJETIVOS ESPECIFICOS
+ Identificar las necesidades específicas de la Clínica Veterinaria Fumican relacionadas con la gestión de usuarios, mascotas, consultas, servicios y pagos.
+ Realizar entrevistas semiestructuradas con el personal de la clínica, encuestas a usuarios finales y sesiones de brainstorming para capturar todos los requisitos funcionales y no funcionales.
+ Analizar los requisitos recopilados para elaborar especificaciones detalladas que servirán como base para el diseño del sistema.
+ Validar y priorizar los requisitos, realizar análisis de factibilidad y especificar detalladamente los casos de uso y flujos de información.
+ Planificar la solución tecnológica, incluyendo la arquitectura del sistema, los componentes de software, las interfaces de usuario y las bases de datos.
+ Crear diagramas de arquitectura, diseñar la base de datos y las interfaces de usuario, y definir las interacciones entre los componentes del sistema.
+ Implementar los diseños en un software funcional mediante la codificación y configuración de la aplicación.
+ ALCANCE
+REQUISITOS FUNCIONALES
+Gestion de Usuarios (Propietario, Veterinario, Mascota, Cliente)
+Gestion de Mascotas
+Gestion de Productos (Medicamentos, etc)
+Gestion de Servicios
+Gestion de Consultas (Reserva, Diagnóstico, Tratamiento)
+Gestion de Historial
+Gestion de Pagos (Contado, Crédito)
+Reportes y Estadisticas
+REQUISITOS NO FUNCIONALES
+Eficiencia: El software deberá procesar los datos y generar los resultados (incluyendo reportes y consultas) con tiempos de respuesta rápidos, garantizando una experiencia de usuario fluida, incluso bajo condiciones de carga operativa normal. 
+Escalabilidad: El software deberá ser escalable para manejar un gran volumen de usuarios y datos almacenados sin comprometer su rendimiento ni la disponibilidad del servicio. 
+Seguridad: El software deberá garantizar la seguridad, confidencialidad e integridad y disponibilidad de la información de los usuarios y pacientes, empleando mecanismos de autenticación, control de acceso basado en roles y medidas de cifrado para datos sensibles.
+Usabilidad: La interfaz de usuario del software deberá ser intuitiva, accesible y fácil de usar, incorporando un diseño atractivo, una navegación coherente y elementos de ayuda contextual. 
+Fiabilidad: El software deberá ser fiable y mantenerse disponible durante los horarios de atención de la clínica, presentando un tiempo de inactividad planificado mínimo y contando con un programa de mantenimiento preventivo y correctivo que asegure su correcto funcionamiento continuo.
+ TECNOLOGIAS PARA EL DESARROLLO DEL SOFTWARE
+ESTRATEGIAS PARA EL DESARROLLO DE SOFTWARE
+Se utilizará como un proceso de desarrollo la metodología PUDS que viene a ser una metodología tradicional, y como tal: Es un modo de desarrollo de carácter adaptable más que predictivo. Orientado a los procesos y emplea la estructura de desarrollo incremental basada en iteraciones y revisiones.
+METODOLOGIA DE DESARROLLO DE SOFTWARE
+PUDS es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto. Estas prácticas se apoyan unas a otras y su selección tiene origen en un estudio de la manera de trabajar de equipos altamente productivos.
+FASE DE ANALISIS
+La fase de diseño o de iniciación contiene los flujos de trabajo necesarios para el acuerdo de las partes interesadas interesados con los objetivos, la arquitectura y la planificación del proyecto. Si estos actores tienen un buen conocimiento, no será necesario analizar. De lo contrario, se requiere un análisis más elaborado. 
+En esta etapa, los requisitos esenciales del sistema se transforman en los casos de uso. El objetivo no es para cerrarlas en absoluto, sino sólo las que sean necesarias para dar forma a la opinión.
+FASE DE ELABORACION
+La preparación será para el diseño del sistema, como complemento de la encuesta y/o documentación de casos de uso, frente a la arquitectura del sistema, revisar el modelo de negocio para el proyecto e iniciar la versión del manual del usuario.
+FASE DE CONSTRUCCION
+En la fase de construcción, el desarrollo físico del software se inicia, códigos de producción, pruebas alfa. pruebas beta se llevaron a cabo al inicio de la fase de transición. Se debe aceptar las pruebas, procesos estables y de prueba, y el código del sistema son línea de base.
+FASE DE TRANSICION
+En esta fase es la entrega de software, que se lleva a cabo el plan de despliegue y entrega, el seguimiento y la calidad del software. Productos se van a entregar, y coloque la satisfacción del cliente. Esta etapa también se lleva a cabo la formación de los usuarios.
+ ELEMENTOS DE UN SISTEMA BASADO EN COMPUTADORAS
+HARDWARE
+Servidor
+Memoria RAM 4Gb.
+Disco Duro 1Tb.
+Microprocesador CD-ROM
+Cliente
+Computadoras con los requisitos básicos del sistema
+Cables de red (conexión a internet)
+Medios de comunicación 
+Switch, (para la conexión de red)
+Wi-fi (para la comunicación inalámbrica de la información )
+SOFTWARE
+Servidor
+PostgreSQL.
+Sistema operativo Windows 10, Windows 11.
+Cliente
+Sistema operativo Windows 10 o 11.
+Navegador (Chrome, Mozilla, Opera, etc.).
+Lenguaje de programación JAVA
+CAPITULO 2:
+CAPTURA DE REQUISITOS
+IDENTIFICAR ACTORES
+A1. Propietario/Administrador
+A2. Veterinario
+A3. Cliente
+A1. Propietario/Administrador
+El Administrador es el responsable principal del sistema de gestión de la veterinaria. Este actor tiene permisos completos para acceder y modificar todas las áreas del sistema, incluyendo la administración de usuarios, control de inventario, configuración del sistema y generación de reportes. Su rol implica supervisar las operaciones generales de la clínica, optimizar los procesos y asegurar que el sistema funcione correctamente para todos los demás usuarios.
+A2. Veterinario
+El Veterinario es el profesional médico encargado de brindar atención y tratamiento a los pacientes (mascotas). Este actor puede acceder al historial médico de cada paciente, registrar diagnósticos, realizar consultas, prescribir tratamientos y dar seguimiento a la salud de las mascotas. Su rol es crucial para el diagnóstico y cuidado de los animales, y tiene acceso a los datos médicos necesarios para tomar decisiones informadas sobre su atención.
+A3. Cliente
+El Cliente es el dueño de la mascota que recibe los servicios veterinarios. Este actor tiene un acceso limitado al sistema, donde puede ver el perfil de su mascota, revisar el historial médico (si es permitido), Consultar reservas, diagnostico o tratamientos recomendaciones dadas por el veterinario. El cliente interactúa principalmente para agendar citas y recibir actualizaciones sobre la salud de su mascota.
+IDENTIFICAR LOS CASOS DE USO
+CU1. Gestión de Usuarios 
+CU2. Gestión de Mascotas  
+CU3. Gestión de Productos
+CU4. Gestión de Servicio
+CU5. Gestión de Consulta 
+      CU6. Gestión de Historial
+      CU7. Gestión de Pagos 
+      CU8. Reportes y Estadísticas
+DETALLES DE CASOS DE USO
+CU1. Gestión de Usuarios
+CU2. Gestión de Mascotas  
+CU3. Gestión de Productos
+CU4. Gestión de Servicios
+      CU5. Gestión de Consultas
+      CU6. Gestión de Historial
+      CU7. Gestión de Pagos
+      CU8.  Estadísticas
+DIAGRAMA GENERAL DE CASO DE USO
+CAPITULO 3
+ANALISIS 
+ANALISIS DE LA ARQUITECTURA
+IDENTIFICAR PAQUETES
+P1. DASHBOARD
+P2. GESTION DE USUARIOS
+P3. ADMINISTRAR SERVICIOS
+P4. GESTION DE CONSULTAS
+P5. GESTION DE PAGOS
+RELACIONAR PAQUETES CON CASO DE USO
+P1. DASHBOARD
+P2. GESTION DE USUARIOS
+P3. ADMINISTRAR SERVICIOS
+P4. GESTION DE CONSULTAS
+P5. GESTION DE PAGOS
+DIAGRAMA DE ENCAPSULAMIENTO DE PAQUETES
+P1. DASHBOARD
+P2. GESTION DE USUARIOS
+P3. ADMINISTRAR SERVICIOS
+P4. ADMINISTRAR CONSULTAS
+P5. GESTION DE PAGOS
+ANALISIS DE CASOS DE USO
+DIAGRAMAS DE COMUNICACIÓN
+CU1. GESTIÓN DE USUARIOS
+CU2. GESTIÓN DE MASCOTAS
+CU3. GESTIÓN DE PRODUCTOS
+CU4. GESTIÓN DE SERVICIOS
+CU5. GESTIÓN DE CONSULTAS
+CU6. GESTIÓN DE HISTORIAL
+CU7. GESTIÓN DE PAGOS
+CU8. REPORTES Y ESTADÍSTICAS
+CAPITULO 4
+DISEÑO 
+DISEÑO DE ARQUITECTURA
+DIAGRAMA DE DESPLIEGUE
+DISEÑO DE DATOS
+DISEÑO LOGICO
+DIAGRAMA DE CLASES
+MAPEO
+almacenes
+categorías
+clientes 
+consulta_servicios
+consulta_medicas 
+cuotas_credito 
+detalle_nota_compra 
+detalle_nota_venta 
+especies 
+historial_vacunacion 
+inventarios 
+Mascotas
+notas_compra
+notas_venta
+pagos
+permisos
+productos
+proveedores
+razas
+roles
+roles_permisos
+servicios
+tratamientos
+usuarios
+vacunas
+veterinarios
+DISEÑO FISICO
+-- -----------------------------------------------------
+-- CU1: GESTIÓN DE USUARIOS
+-- -----------------------------------------------------
+CREATE TABLE roles (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL UNIQUE,         -- 'administrador', 'veterinario', 'cliente'
+    descripcion TEXT,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE permisos (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL UNIQUE,         -- 'gestionar_usuarios', 'registrar_consulta', etc.
+    descripcion TEXT,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE roles_permisos (
+    rol_id INT REFERENCES roles(id) ON DELETE CASCADE,
+    permiso_id INT REFERENCES permisos(id) ON DELETE CASCADE,
+    PRIMARY KEY (rol_id, permiso_id)
+);
+CREATE TABLE usuarios (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,
+    email VARCHAR(255) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL,              -- Hash bcrypt
+    esta_activo BOOLEAN DEFAULT TRUE,            -- Para activar/desactivar sin borrar
+    rol_id INT REFERENCES roles(id),
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- Perfil extendido del veterinario
+CREATE TABLE veterinarios (
+    id SERIAL PRIMARY KEY,
+    usuario_id INT REFERENCES usuarios(id) ON DELETE CASCADE,
+    especialidad VARCHAR(255),                   -- 'Cirugía', 'Dermatología', etc.
+    numero_colegiatura VARCHAR(100),
+    telefono VARCHAR(50),
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- Perfil extendido del cliente/propietario
+CREATE TABLE clientes (
+    id SERIAL PRIMARY KEY,
+    usuario_id INT REFERENCES usuarios(id) ON DELETE CASCADE,
+    nombre VARCHAR(255) NOT NULL,
+    apellido VARCHAR(255) NOT NULL,
+    telefono VARCHAR(50),
+    genero VARCHAR(50),
+    fecha_nacimiento DATE,
+    direccion VARCHAR(255),
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- -----------------------------------------------------
+-- CU2: GESTIÓN DE MASCOTAS
+-- -----------------------------------------------------
+CREATE TABLE especies (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,                -- 'Perro', 'Gato', 'Ave', etc.
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE razas (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,                -- 'Bulldog', 'Labrador', etc.
+    especie_id INT REFERENCES especies(id) ON DELETE CASCADE,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE mascotas (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,
+    peso FLOAT,
+    color VARCHAR(50),
+    genero VARCHAR(20),                          -- 'macho', 'hembra'
+    fecha_nacimiento DATE,
+    url_foto TEXT,
+    cliente_id INT REFERENCES clientes(id) ON DELETE CASCADE,
+    raza_id INT REFERENCES razas(id),
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- -----------------------------------------------------
+-- CU3: GESTIÓN DE PRODUCTOS (MEDICAMENTOS)
+-- -----------------------------------------------------
+CREATE TABLE categorias (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,                -- 'Antibiótico', 'Antiparasitario', etc.
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE proveedores (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,
+    pais VARCHAR(255),
+    telefono VARCHAR(50),
+    email VARCHAR(255),
+    direccion VARCHAR(255),
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE almacenes (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,
+    ubicacion VARCHAR(255),
+    descripcion TEXT,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE productos (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,
+    dosificacion VARCHAR(50),                    -- '500mg', '10ml', etc.
+    fabricante VARCHAR(255),
+    fecha_vencimiento DATE,
+    sustancia_controlada BOOLEAN DEFAULT FALSE,
+    categoria_id INT REFERENCES categorias(id),
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- Stock por almacén (permite múltiples almacenes)
+CREATE TABLE inventarios (
+    id SERIAL PRIMARY KEY,
+    stock INT NOT NULL DEFAULT 0,
+    precio FLOAT NOT NULL,                       -- Precio de venta actual
+    producto_id INT REFERENCES productos(id) ON DELETE CASCADE,
+    almacen_id INT REFERENCES almacenes(id) ON DELETE CASCADE,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE (producto_id, almacen_id)             -- Un registro por producto/almacén
+);
+-- Notas de compra (entrada de productos de proveedores)
+CREATE TABLE notas_compra (
+    id SERIAL PRIMARY KEY,
+    fecha_compra DATE DEFAULT CURRENT_DATE,
+    monto_total FLOAT NOT NULL,
+    proveedor_id INT REFERENCES proveedores(id),
+    almacen_id INT REFERENCES almacenes(id),
+    usuario_id INT REFERENCES usuarios(id),      -- Quien registró la compra
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE detalles_nota_compra (
+    id SERIAL PRIMARY KEY,
+    nota_compra_id INT REFERENCES notas_compra(id) ON DELETE CASCADE,
+    producto_id INT REFERENCES productos(id),
+    cantidad INT NOT NULL,
+    precio_compra FLOAT NOT NULL,
+    subtotal FLOAT,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- -----------------------------------------------------
+-- CU4: GESTIÓN DE SERVICIOS
+-- (Baño, Grooming, Cirugía, Desparasitación, etc.)
+-- -----------------------------------------------------
+CREATE TABLE servicios (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,                -- 'Baño', 'Grooming', 'Cirugía', etc.
+    descripcion TEXT,
+    precio FLOAT NOT NULL,
+    esta_activo BOOLEAN DEFAULT TRUE,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- -----------------------------------------------------
+-- CU5: GESTIÓN DE CONSULTAS
+-- Flujo: Reservada → En curso → Finalizada / Cancelada
+-- -----------------------------------------------------
+CREATE TABLE consultas_medicas (
+    id SERIAL PRIMARY KEY,
+    fecha DATE NOT NULL,
+    hora TIME,                                   -- Hora de la reserva/cita
+    motivo TEXT NOT NULL,                        -- Motivo de consulta
+    diagnostico TEXT,                            -- Se completa al finalizar
+    costo_consulta FLOAT DEFAULT 0,
+    estado VARCHAR(50) DEFAULT 'reservada',      -- 'reservada', 'en_curso', 'finalizada', 'cancelada'
+    mascota_id INT REFERENCES mascotas(id) ON DELETE CASCADE,
+    usuario_id INT REFERENCES usuarios(id),      -- Veterinario asignado
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- Servicios realizados dentro de una consulta
+CREATE TABLE consulta_servicios (
+    id SERIAL PRIMARY KEY,
+    consulta_id INT REFERENCES consultas_medicas(id) ON DELETE CASCADE,
+    servicio_id INT REFERENCES servicios(id),
+    cantidad INT DEFAULT 1,
+    precio FLOAT NOT NULL,                       -- Precio al momento del servicio
+    notas TEXT,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- Medicamentos recetados en una consulta
+CREATE TABLE tratamientos (
+    id SERIAL PRIMARY KEY,
+    consulta_id INT REFERENCES consultas_medicas(id) ON DELETE CASCADE,
+    producto_id INT REFERENCES productos(id),    -- Medicamento recetado
+    cantidad INT DEFAULT 1,
+    instrucciones_dosis TEXT,                    -- 'Una pastilla cada 8 horas por 7 días'
+    notas TEXT,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- -----------------------------------------------------
+-- CU6: GESTIÓN DE HISTORIAL
+-- -----------------------------------------------------
+-- Catálogo de vacunas disponibles
+CREATE TABLE vacunas (
+    id SERIAL PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,                -- 'Parvovirus', 'Rabia', etc.
+    duracion_dias INT,                           -- Días hasta el próximo refuerzo
+    notas TEXT,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- Historial de vacunación por mascota
+CREATE TABLE historial_vacunacion (
+    id SERIAL PRIMARY KEY,
+    mascota_id INT REFERENCES mascotas(id) ON DELETE CASCADE,
+    vacuna_id INT REFERENCES vacunas(id),
+    fecha_aplicacion DATE NOT NULL DEFAULT CURRENT_DATE, -- Cuándo se vacunó
+    fecha_proxima DATE,                          -- Próxima dosis
+    aplicado_por INT REFERENCES usuarios(id),    -- Veterinario que aplicó
+    notas TEXT,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- -----------------------------------------------------
+-- CU7: GESTIÓN DE PAGOS (Contado y Crédito)
+-- -----------------------------------------------------
+-- Nota de venta: comprobante que agrupa lo que debe el cliente
+CREATE TABLE notas_venta (
+    id SERIAL PRIMARY KEY,
+    fecha_venta TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    monto_total FLOAT NOT NULL,
+    estado VARCHAR(50) DEFAULT 'pendiente',      -- 'pendiente', 'pagado', 'parcial', 'anulado'
+    cliente_id INT REFERENCES clientes(id),
+    usuario_id INT REFERENCES usuarios(id),      -- Cajero/empleado
+    consulta_id INT REFERENCES consultas_medicas(id), -- Vincula la venta a una consulta
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- Detalle de productos vendidos en la nota de venta
+CREATE TABLE detalles_nota_venta (
+    id SERIAL PRIMARY KEY,
+    nota_venta_id INT REFERENCES notas_venta(id) ON DELETE CASCADE,
+    producto_id INT REFERENCES productos(id),
+    cantidad INT NOT NULL,
+    precio_venta FLOAT NOT NULL,
+    subtotal FLOAT,
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- Registro real de pagos recibidos (contado o abonos de crédito)
+CREATE TABLE pagos (
+    id SERIAL PRIMARY KEY,
+    fecha_pago TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    monto FLOAT NOT NULL,
+    metodo_pago VARCHAR(50) NOT NULL,            -- 'efectivo', 'tarjeta', 'qr', 'transferencia'
+    tipo_pago VARCHAR(50) DEFAULT 'contado',     -- 'contado', 'credito'
+    id_transaccion_externa VARCHAR(100),         -- Referencia de banco/app de pago
+    nota_venta_id INT REFERENCES notas_venta(id) ON DELETE CASCADE,
+    usuario_id INT REFERENCES usuarios(id),      -- Quien recibió el pago
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- Cuotas para pagos a crédito
+CREATE TABLE cuotas_credito (
+    id SERIAL PRIMARY KEY,
+    pago_id INT REFERENCES pagos(id) ON DELETE CASCADE,
+    numero_cuota INT NOT NULL,                   -- 1, 2, 3...
+    fecha_vencimiento DATE NOT NULL,             -- Fecha límite de la cuota
+    monto FLOAT NOT NULL,
+    fecha_pago DATE,                             -- NULL = aún no pagada
+    estado VARCHAR(50) DEFAULT 'pendiente',      -- 'pendiente', 'pagado', 'vencido'
+    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+DIAGRAMA DE SECUENCIA
+NOTA VENTA
+
+
+NOTA COMPRA
+CAPITULO 5
+IMPLEMENTACION
+HERRAMIENTAS DE DESARROLLO
+HERRAMIENTAS DE HARDWARE
+SERVIDOR UAGRM
+Es un servidor que nos proporcionó el docente a cargo de la materia para poder realizar la implementación del servidor web, debido a la pandemia que se está viviendo a nivel mundial.
+CLIENTE
+3 computadoras con requisitos básicos 
+Conexión por red WAN 
+MEDIOS DE COMUNICACIÓN
+Wifi (para comunicación inalámbrica de información) 
+HERRAMIENTAS DE SOFTWARE
+SERVIDOR
+Servidor de base de datos (postgreSQL) 
+Servidor web 
+CLIENTE
+Pgadmin 
+Lenguaje de programación JAVA 
+Sistema Operativo Windows 11 
+CAPITULO 6
+CONCLUSIONES
+La realización de este proyecto permitió el desarrollo exitoso de un software de gestión integral para la Clínica Veterinaria Fumican, cumpliendo con el objetivo general de centralizar y optimizar la administración de usuarios, mascotas, inventarios y servicios clínicos. A través de un proceso estructurado que incluyó la identificación de necesidades, recopilación y análisis de requisitos mediante entrevistas, encuestas y sesiones de trabajo, se lograron definir especificaciones técnicas claras y detalladas.
+Posteriormente, se llevó a cabo una planificación cuidadosa de la arquitectura del sistema, el diseño de interfaces intuitivas y la estructuración eficiente de la base de datos, lo cual facilitó una implementación sólida y funcional. La aplicación final responde a los requerimientos de la clínica, mejora los procesos internos, reduce errores administrativos y fortalece la atención al cliente.
+CAPITULO 7
+BIBLIOGRAFIA Y ANEXOS
+BIBLIOGRAFIA
+Autentia (2008). JavaMail: Envía e-mails desde tu proyecto Java.
+Recuperado de: https://www.adictosaltrabajo.com/2008/12/01/javamail/
+Webempresa (2019). Conectar con PostgreSQL utilizando el driver JDBC –
+Java PostgreSQL JDBC. Recuperado de: http://codigoxules.org/conectarpostgresql-utilizando-driver-jdbc-java-postgresql-jdbc/
+Diego Ponce de León Corrientes, Argentina (2010). TABLAS EN HTML.
+Recuperado de: https://www.htmlquick.com/es/tutorials/tables.html
+Java TPoint (2012). Eliminar correo electrónico en Java. Recuperado de: https://www.javatpoint.com/example-of-deleting-email-using-javamail-api
+Tutorials Point (2011). JavaMail API - Checking Emails.Recuperado de:https://www.tutorialspoint.com/javamail_api/javamail_api_checking_emails.htm
+ANEXOS
+Documento de comandos Email
+Caso de uso gestionar usuarios
+Comando: LISTARCLIENTES[*]
+Comando: CREATECLIENTES[params]
+Ejemplo: 
+CREATECLIENTES[Gonzalo, Quispe Huanca, 12345678, masculino, 2000-11-01, ruddygonzqh@gmail.com, password]
+Caso de uso gestionar mascotas
+Comando: LISTARMASCOTAS[*]
+Comando: CREATEMASCOTAS[parms]
+Ejemplo: CREATEMASCOTAS[Pacho 3, 10.5, Blanco, 2028-10-10, https://google.com, 2, 6]
+Comando: CREATEESPECIES[params]
+Ejemplo: CREATEESPECIES[perro]
+Comando: CREATERAZAS[params]
+Ejemplo: CREATERAZAS[Bulldog, 12]
+Gestionar medicamentos
+Comando: LISTARMEDICAMENTOS[*]
+Comando: CREATEMEDICAMENTOS[params]
+Ejemplo: CREATEMEDICAMENTOS[Amoxicilina 500mg, 500mg, Labs ATI, 01-12-2028, 0, 1]
+Gestionar inventarios
+Comando: LISTARINVENTARIOS[*]
+Comando: LISTARNOTASVENTAS[*]
+Comando: CREATENOTASVENTAS[parms]
+Comando: LISTARNOTASCOMPRAS[*]
+Comando: CREATENOTASCOMPRAS[params]
+Reportes y estádisticas
+Comando: LISTARCOMPRASPORMES[*]
+Comando: LISTARCOMPRASPORPROVEEDOR[*]
+Comando: LISTARVENTASPORCLIENTE[*]
+Comando: LISTARVENTASPORMES[*]

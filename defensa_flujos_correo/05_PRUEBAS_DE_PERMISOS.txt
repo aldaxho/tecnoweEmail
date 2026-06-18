@@ -1,0 +1,83 @@
+FLUJO 5 - PRUEBAS DE PERMISOS
+
+Objetivo:
+Demostrar que el sistema no solo responde comandos, sino que valida permisos por rol.
+
+------------------------------------------------------------
+PRUEBA A - Cliente intentando crear categoria
+------------------------------------------------------------
+
+Correo remitente:
+ricardotapiaalarcon@gmail.com
+
+ASUNTO:
+CREATECATEGORIAS[Categoria Prohibida]
+
+Resultado esperado:
+Error: no tiene permiso para ejecutar este comando.
+
+------------------------------------------------------------
+PRUEBA B - Cliente intentando listar medicamentos
+------------------------------------------------------------
+
+Correo remitente:
+ricardotapiaalarcon@gmail.com
+
+ASUNTO:
+LISTARMEDICAMENTOS[*]
+
+Resultado esperado:
+Error: no tiene permiso para ejecutar este comando.
+
+------------------------------------------------------------
+PRUEBA C - Cliente intentando usar comando tecnico admin
+------------------------------------------------------------
+
+Correo remitente:
+ricardotapiaalarcon@gmail.com
+
+ASUNTO:
+LISPER["*"]
+
+Resultado esperado:
+Error: no tiene permiso para ejecutar este comando.
+
+------------------------------------------------------------
+PRUEBA D - Veterinario intentando usar comando tecnico admin
+------------------------------------------------------------
+
+Correo remitente:
+aldocopa2000@gmail.com
+
+ASUNTO:
+LISPER["*"]
+
+Resultado esperado:
+Error: no tiene permiso para ejecutar este comando.
+
+------------------------------------------------------------
+PRUEBA E - Administrador usando comando tecnico
+------------------------------------------------------------
+
+Correo remitente:
+copaaldair23@gmail.com
+
+ASUNTO:
+LISPER["*"]
+
+Resultado esperado:
+El administrador puede listar.
+
+------------------------------------------------------------
+PRUEBA F - Correo no registrado usando HELP
+------------------------------------------------------------
+
+Correo remitente:
+un correo que no este registrado
+
+ASUNTO:
+HELP
+
+Resultado esperado:
+El sistema indica que el correo no esta registrado y muestra solo el registro inicial.
+

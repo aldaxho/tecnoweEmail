@@ -1,0 +1,82 @@
+FLUJO 3 - CLIENTE RICARDO
+
+Correo remitente:
+ricardotapiaalarcon@gmail.com
+
+Actor segun documentacion:
+Cliente / propietario de mascota.
+
+Datos actuales:
+- Usuario ID: 5
+- Cliente ID: 4
+- CI: 90000009
+- Rol: cliente
+
+Que demuestra este flujo:
+- El cliente tiene acceso limitado.
+- El cliente ve solo sus mascotas.
+- El cliente ve solo sus notas de venta.
+- El cliente puede generar QR de pago.
+
+------------------------------------------------------------
+PASO 1 - Ver comandos disponibles como cliente
+------------------------------------------------------------
+
+ASUNTO:
+HELP
+
+Resultado esperado:
+El cliente NO debe ver comandos administrativos.
+El cliente deberia ver:
+- LISTARMASCOTAS[*]
+- LISTARNOTASVENTAS[*]
+- GENERAR_QR
+- CONSULTAR_QR
+
+------------------------------------------------------------
+PASO 2 - Listar sus mascotas
+------------------------------------------------------------
+
+ASUNTO:
+LISTARMASCOTAS[*]
+
+Resultado esperado:
+Ricardo solo ve mascotas asociadas a su correo.
+Si aun no tiene mascota, debe responder:
+No tiene mascotas registradas.
+
+Si antes el veterinario creo Firulais para cliente ID 4, Ricardo debe ver solo Firulais.
+
+------------------------------------------------------------
+PASO 3 - Listar sus notas de venta
+------------------------------------------------------------
+
+ASUNTO:
+LISTARNOTASVENTAS[*]
+
+Resultado esperado:
+Ricardo solo ve notas de venta asociadas a su cliente ID.
+
+------------------------------------------------------------
+PASO 4 - Intentar comando no permitido
+------------------------------------------------------------
+
+ASUNTO:
+CREATECATEGORIAS[Categoria Cliente No Permitida]
+
+Resultado esperado:
+Error: no tiene permiso para ejecutar este comando.
+
+------------------------------------------------------------
+PASO 5 - Intentar ver medicamentos
+------------------------------------------------------------
+
+ASUNTO:
+LISTARMEDICAMENTOS[*]
+
+Resultado esperado:
+Error: no tiene permiso para ejecutar este comando.
+
+Explicacion:
+El cliente no gestiona productos ni inventario. Segun la documentacion su acceso es limitado.
+
